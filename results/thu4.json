@@ -1,0 +1,87 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Thêm augmentation nâng cao đổi phong cách FDA cho ảnh synth và dán thêm vật thể nhỏ để giảm domain gap và tăng AP50 person.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "style": "fda",
+      "apply_to": "synth",
+      "paste_person": 3,
+      "paste_car": 2
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 100
+  },
+  "device": "0",
+  "train_seconds": 75,
+  "labels": "0a3e69d5094c",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 25,
+        "tp": 5,
+        "fp": 10,
+        "ap50": 35.6,
+        "recall": 20.0,
+        "precision": 33.3
+      },
+      "car": {
+        "support": 102,
+        "tp": 64,
+        "fp": 14,
+        "ap50": 70.5,
+        "recall": 62.7,
+        "precision": 82.1
+      },
+      "all": {
+        "support": 127,
+        "tp": 69,
+        "fp": 24,
+        "ap50": 53.0,
+        "recall": 54.3,
+        "precision": 74.2
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 0,
+        "ap50": 99.7,
+        "recall": 96.2,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "note": "Giảm số ảnh mô phỏng từ 200 xuống 100 để giảm nhiễu domain gap và giữ tỷ lệ ảnh thật cao hơn.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

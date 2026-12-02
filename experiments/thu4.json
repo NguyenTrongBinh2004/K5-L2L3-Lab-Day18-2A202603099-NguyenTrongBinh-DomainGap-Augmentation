@@ -1,0 +1,20 @@
+{
+  "note": "Thêm augmentation nâng cao đổi phong cách FDA cho ảnh synth và dán thêm vật thể nhỏ để giảm domain gap và tăng AP50 person.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "style": "fda",
+    "apply_to": "synth",
+    "paste_person": 3,
+    "paste_car": 2
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
